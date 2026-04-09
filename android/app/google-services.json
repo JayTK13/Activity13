@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "453031828251",
+    "project_id": "jaden-act13",
+    "storage_bucket": "jaden-act13.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:453031828251:android:83be156f15a4236527d1be",
+        "android_client_info": {
+          "package_name": "com.example.act13"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMJASrzFhHTrseaAI1hK3dg7YPIeEZGII"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
